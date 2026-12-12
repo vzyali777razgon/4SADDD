@@ -221,7 +221,7 @@ public:
 
     void paint (juce::Graphics& g) override
     {
-        const auto r = getLocalBounds().toFloat();
+        auto r = getLocalBounds().toFloat();
         g.setColour (juce::Colour (0xff2a1a05));
         g.fillRoundedRectangle (r, 8.f);
         g.setColour (juce::Colour (0xff6a4a12));
