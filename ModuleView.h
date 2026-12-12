@@ -1,6 +1,6 @@
 #pragma once
 #include <vector>
-#include "../PluginProcessor.h"
+#include "PluginProcessor.h"
 #include "Skins.h"
 #include "SadLookAndFeel.h"
 #include "Widgets.h"
@@ -156,7 +156,7 @@ public:
 
     void paint (juce::Graphics& g) override
     {
-        const auto r = getLocalBounds().toFloat();
+        auto r = getLocalBounds().toFloat();
         g.setColour (juce::Colour (0xff2a1c12));
         g.fillRoundedRectangle (r, 10.f);
         g.setColour (juce::Colour (0xff4a3524));
